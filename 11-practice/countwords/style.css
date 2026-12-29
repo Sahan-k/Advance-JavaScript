@@ -1,0 +1,16 @@
+.final{
+  margin:20px;
+  padding-left:40px;
+  color:rgb(128, 0, 0);
+  background-color: #7b64ba;
+  border: 1px solid #ccc;
+  max-width: 300px;
+  cursor: pointer;
+}
+
+#output{
+  margin:20px;
+  color:rgb(85, 255, 0);
+  font-size: 20px;
+  font-weight: bold;
+}
